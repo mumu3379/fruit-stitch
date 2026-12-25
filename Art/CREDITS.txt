@@ -1,0 +1,11 @@
+Apple, pear, and orange pixel sprites by GamerYouTubik, CC0 1.0 Universal.
+Source: https://opengameart.org/content/16x16-fruits-for-rpg-roguelike-puzzle-sprites
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Adapted for this game with nearest-neighbor scaling and original cut-surface pixels.
+
+Wood panel and button borders adapted from UI Pack - Pixel Adventure by Kenney, CC0 1.0 Universal.
+Source: https://opengameart.org/content/ui-pack-pixel-adventure
+
+Typography adapted from Fusion Pixel Font, 12px proportional Simplified Chinese by TakWolf, SIL OFL 1.1.
+Source: https://github.com/TakWolf/fusion-pixel-font
+Font license files are in the Font folder.
